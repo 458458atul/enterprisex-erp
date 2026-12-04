@@ -1,0 +1,23 @@
+version: '3.8'
+
+services:
+  db:
+    image: postgres:15
+    container_name: enterprisex_db
+    environment:
+      POSTGRES_USER: admin
+      POSTGRES_PASSWORD: adminpassword
+      POSTGRES_DB: enterprisex
+    ports:
+      - "5433:5432" # Bahar se 5433 par chalega
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+
+  redis:
+    image: redis:7
+    container_name: enterprisex_redis
+    ports:
+      - "6380:6379" # Bahar se 6380 par chalega
+
+volumes:
+  postgres_data:
