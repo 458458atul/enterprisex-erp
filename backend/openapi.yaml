@@ -6,12 +6,3 @@ paths:
   /api/v1/health:
     get:
       summary: Check API Health
-      responses:
-        '200':
-          description: API is running
-  /api/v1/auth/login:
-    post:
-      summary: Login user
-      responses:
-        '200':
-          description: Returns JWT token
